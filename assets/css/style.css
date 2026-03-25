@@ -1,0 +1,116 @@
+        @font-face {
+            font-family: "Young Serif";
+            src: url("../fonts/young-serif/YoungSerif-Regular.ttf");
+        }
+        
+        @font-face {
+            font-family: "Outfit";
+            src: url("../fonts/outfit/Outfit-VariableFont_wght.ttf");
+        }
+        
+         :root {
+            --main-font-size: hsl(30, 10%, 34%);
+            --color-h3: hsl(332, 51%, 32%);
+            --color-h2: hsl(14, 45%, 36%);
+            --bg-container: hsl(0, 0%, 100%);
+            --bg-preparation-time: hsl(330, 100%, 98%);
+            --bg-body: hsl(30, 54%, 90%);
+            --color-text: hsl(30, 10%, 34%);
+            --color-h1-text: hsl(24, 5%, 18%);
+            --color-line: hsl(30, 18%, 87%);
+            --font-text: 'Outfit';
+            --font-heading: 'Young Serif';
+        }
+        
+        html {
+            font-size: 16px;
+        }
+        
+        body {
+            color: var(--color-text);
+            font-family: var(--font-text);
+            background-color: var(--bg-body);
+            padding-top: 2em;
+            padding-bottom: 2em;
+        }
+        
+        .container {
+            max-width: 1440px;
+            min-width: 375px;
+            background-color: var(--bg-container);
+            width: 70%;
+            margin: auto;
+            padding: 2em;
+        }
+        
+        .time {
+            background-color: var(--bg-preparation-time);
+            padding: 1em;
+            border-radius: 10px;
+        }
+        
+        .time ul li span {
+            font-weight: 700;
+        }
+        
+        .ingredients {
+            border-bottom: 1px solid var(--color-line);
+        }
+        
+        .instruction ol li span {
+            font-weight: 700;
+        }
+        
+        .color {
+            color: var(--color-h2);
+            font-weight: 600;
+        }
+        
+        img {
+            max-width: 100%;
+            object-fit: cover;
+        }
+        
+        header img {
+            border-radius: 10px;
+        }
+        
+        h3 {
+            color: var(--color-h3);
+        }
+        
+        h2 {
+            color: var(--color-h2);
+        }
+        
+        h1 {
+            color: var(--color-h1-text);
+        }
+        
+        table tr {
+            border-bottom: 1px solid var(--color-line);
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .nutrition table .remove {
+            border: none;
+        }
+        
+        table {
+            width: 100%;
+        }
+        
+        table tr td {
+            flex: 1;
+            padding: 10px;
+        }
+        
+        li::marker {
+            color: var(--color-h3);
+            font-weight: 600;
+        }
+        
+        li {
+            padding-left: 2em;
+        }
